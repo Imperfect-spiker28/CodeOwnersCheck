@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codeownerscheck"
+version = "0.1.0"
+description = "Zero-dependency CODEOWNERS syntax validator, unowned-path coverage auditor, and reviewer-mapping tester for CI/CD."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Anwin C M", email = "Anwincm8@gmail.com"}]
+
+[project.scripts]
+codeownerscheck = "codeownerscheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
